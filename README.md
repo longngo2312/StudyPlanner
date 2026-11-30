@@ -75,7 +75,6 @@ backend/
     plot_benchmarks.py   generates the benchmark plots and CSV
   tests/                 pytest suite
 frontend-placeholder/    single-file demo UI (no build step)
-[TODO: frontend/]        [TODO: Coleman's React app, if used]
 ```
 
 ## Installation and Execution
