@@ -74,7 +74,6 @@ backend/
   scripts/
     plot_benchmarks.py   generates the benchmark plots and CSV
   tests/                 pytest suite
-frontend-placeholder/    single-file demo UI (no build step)
 ```
 
 ## Installation and Execution
